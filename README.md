@@ -11,7 +11,7 @@ A running log of interior design ideas, inspiration, and references for the hous
 ## Structure
 
 - `notes/inspiration-links.md` — running list of links **in the order they were added**, each with the date and a short description
-- `notes/kitchen/` — kitchen pictures I like, grouped by color (one folder per color, e.g. `notes/kitchen/warm-yellow/`)
+- `notes/kitchen/` — kitchen pictures I like, grouped by color: one note per color (e.g. `notes/kitchen/warm-yellow.md`), image files in `notes/kitchen/images/`
 - More room- or topic-specific folders can be added as the project grows
 
 ## Workflow

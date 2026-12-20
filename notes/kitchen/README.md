@@ -1,15 +1,14 @@
 # Kitchen 🍳
 
-Kitchen pictures I like, grouped by color. Each color has its own folder holding the pictures and a `README.md` with a short note on each one.
+Kitchen pictures I like, grouped by color. Each color has **one note** that holds all its pictures. The image files themselves are kept in `images/`.
 
 ## Colors
 
-| Color | Pictures | Folder |
+| Color | Pictures | Note |
 |---|---|---|
-| Warm yellow | 1 | [warm-yellow/](warm-yellow/README.md) |
+| Warm yellow | 1 | [warm-yellow.md](warm-yellow.md) |
 
 ## Adding a picture
 
-1. Pick the color group (or make a new folder, e.g. `sage-green/`, and add a row above).
-2. Save the picture as `NN-short-description.png`, numbered in the order added.
-3. Add an entry to that color's `README.md`: date, picture, and what I like about it.
+1. Save the picture in `images/` as `<color>-NN-short-description.png` (e.g. `warm-yellow-02-....png`).
+2. Add an entry for it to that color's note (e.g. `warm-yellow.md`). For a new color, create a new note such as `sage-green.md` and add a row above.
