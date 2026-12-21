@@ -4,9 +4,9 @@ Comparison of kitchen countertop materials.
 
 | Material | Main advantages | Main drawbacks | Relative cost* | Fits me? (why) |
 |---|---|---|---|---|
-| **Laminate** | Affordable; many wood, stone, and plain finishes; easy cleaning | Hot pans damage it; water can swell the core at unsealed joints; difficult to repair | Low |  |
-| **Compact laminate / solid laminate** | Slim profile; water-resistant core; tougher than ordinary laminate | Can scratch or scorch; limited repair options | Low–medium |  |
-| **Solid wood / butcher block** | Warm, natural appearance; can be sanded and refinished | Needs regular care; vulnerable to standing water, burns, and dents | Medium |  |
+| **Laminate** | Affordable; many wood, stone, and plain finishes; easy cleaning | Hot pans damage it; water can swell the core at unsealed joints; difficult to repair | Low | ❌ No — can't stand heat |
+| **Compact laminate / solid laminate** | Slim profile; water-resistant core; tougher than ordinary laminate | Can scratch or scorch; limited repair options | Low–medium | ❌ No — can't stand heat |
+| **Solid wood / butcher block** | Warm, natural appearance; can be sanded and refinished | Needs regular care; vulnerable to standing water, burns, and dents | Medium | ❌ No — can't stand heat |
 | **Engineered quartz** | Consistent patterns; stain-resistant; usually needs no sealing | Sensitive to high heat; edges can chip | Medium–high |  |
 | **Newer mineral composites** | Low-silica or silica-free alternatives to traditional quartz; easy maintenance | Composition and performance differ considerably between products | Medium–high |  |
 | **Porcelain / ceramic slabs** | Excellent heat, stain, and scratch resistance; many stone-look finishes | Edges can chip; skilled fabrication needed; patterns may not run through the slab | Medium–high |  |
