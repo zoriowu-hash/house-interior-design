@@ -14,30 +14,30 @@
 
 ## 1. Front of the house
 
-![Facade with coral door](images/terracotta-cream-01-facade.jpeg)
+<img src="images/terracotta-cream-01-facade.jpeg" alt="Facade with coral door" width="400">
 
 Blush-pink upper floors over white stucco, coral-red front door, black-and-white striped canopy, terracotta pots on the balcony.
 
 ## 2. Hallway
 
-![Hallway behind the coral door](images/terracotta-cream-02-hallway.jpeg)
+<img src="images/terracotta-cream-02-hallway.jpeg" alt="Hallway behind the coral door" width="400">
 
 Glossy coral door with a brass knob, cream walls and white woodwork, sisal stair runner, light oak floor, dark cast-iron radiator.
 
 ## 3. Bathroom
 
-![Bathroom with terracotta floor](images/terracotta-cream-03-bathroom.jpeg)
+<img src="images/terracotta-cream-03-bathroom.jpeg" alt="Bathroom with terracotta floor" width="400">
 
 Terracotta-and-cream geometric floor tiles, glossy greige zellige wall tiles, white roll-top bath, black toilet seat, big bird-of-paradise plant under a skylight.
 
 ## 4. Garden
 
-![Garden with dark green glasshouse](images/terracotta-cream-04-garden.jpeg)
+<img src="images/terracotta-cream-04-garden.jpeg" alt="Garden with dark green glasshouse" width="400">
 
 Dark green glasshouse, gravel and timber stepping stones, terracotta pots, blue bistro chairs, old brick wall with climbers.
 
 ## 5. Garden room
 
-![Garden room with rattan](images/terracotta-cream-05-garden-room.jpeg)
+<img src="images/terracotta-cream-05-garden-room.jpeg" alt="Garden room with rattan" width="400">
 
 Cream walls, dark green-black glazing, rattan sofa and chairs, scalloped jute rug, octagon-and-dot floor tiles, woven roof blinds.

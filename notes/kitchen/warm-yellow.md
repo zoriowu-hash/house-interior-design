@@ -6,7 +6,7 @@ Ochre, mustard and golden-yellow kitchens.
 
 - Added: 2026-12-20
 
-![Ochre kitchen with skylights](images/warm-yellow-01-ochre-cabinets-skylights.png)
+<img src="images/warm-yellow-01-ochre-cabinets-skylights.png" alt="Ochre kitchen with skylights" width="400">
 
 - Ochre / mustard Shaker cabinets with a dark, near-black island
 - White marble countertops and a white farmhouse (Belfast) sink with an unlacquered brass bridge faucet
