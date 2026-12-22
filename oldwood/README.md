@@ -52,3 +52,16 @@ All pictures are in this note, newest at the bottom. Image files are kept in `im
 - White-painted board ceiling with a painted beam keeps the room light, so the wood doesn't feel heavy
 - Windows and door have grey-green painted frames; an old panelled door painted red stands out against the logs
 - Wide, worn dark floorboards; light green and grey-blue furniture and a crystal wall sconce
+
+## 5. Dark old logs, beams and raw brick in a modern hallway (Kongsberg, ~1700)
+
+- Added: 2026-12-22
+- Source: FINN.no listing, Møllergata 23, Kongsberg (Vestsiden, the old town): house from around 1700 ([listing](https://www.finn.no/realestate/homes/ad.html?finnkode=452802891), [original image](https://images.finncdn.no/dynamic/1600w/2026/5/vertical-2/08/1/452/802/891_844d17b7-c27a-410c-ab7a-f7d7e8a5f37f.jpg))
+
+<img src="images/oldwood-05-kongsberg-hallway-logs-brick.jpg" alt="Hallway with dark old log wall, timber posts and raw brick" width="800">
+
+- One wall of dark, weathered reddish-brown old logs, used as the backdrop for a small vintage enamel sink and an oval gilt mirror
+- Rough old timber posts and a beam frame the staircase; the stair handrail is an old timber too
+- Raw red brick wall on the other side, and old wide planks standing against the wall on the left
+- Everything else is kept clean and modern: light walls, grey-painted stairs, light oak floor, simple white doors
+- Shows a different way to use old wood: as structure (posts, beams, rail) and single feature walls, mixed with brick, inside an otherwise modern, light space
