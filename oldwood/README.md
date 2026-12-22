@@ -65,3 +65,16 @@ All pictures are in this note, newest at the bottom. Image files are kept in `im
 - Raw red brick wall on the other side, and old wide planks standing against the wall on the left
 - Everything else is kept clean and modern: light walls, grey-painted stairs, light oak floor, simple white doors
 - Shows a different way to use old wood: as structure (posts, beams, rail) and single feature walls, mixed with brick, inside an otherwise modern, light space
+
+## 6. Bare logs next to white-washed logs (Drøbak, ~1750)
+
+- Added: 2026-12-22
+- Source: FINN.no listing, Christian Krohgs vei 3, Drøbak: house from around 1750 by the old centre ([listing](https://www.finn.no/realestate/homes/ad.html?finnkode=465275435), [original image](https://images.finncdn.no/dynamic/1600w/2026/8/vertical-2/06/5/465/275/435_a90c3321-e028-4465-b6d9-2d053ad8e7b6.jpg))
+
+<img src="images/oldwood-06-drobak-bare-and-whitewashed-logs.jpg" alt="Bare honey logs in front, white-washed logs in the rooms beyond" width="800">
+
+- Two finishes on the same old log walls: bare, pale honey-colored logs in the front room, and logs painted white / light grey in the rooms beyond, where the log shape still shows through the paint
+- A crisp white-painted door frame between them makes a neat border between the two finishes
+- White tongue-and-groove ceiling with a dark grey beam; wide, pale, unvarnished pine floorboards
+- Mixed with antiques (carved chair, crystal chandelier), light grey-painted dining chairs, a floral rug and big modern paintings
+- Good idea for my house: keep some rooms in bare wood and paint the logs white in others, so the house feels lighter but still old
