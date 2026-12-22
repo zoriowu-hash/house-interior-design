@@ -29,3 +29,14 @@ All pictures are in this note, newest at the bottom. Image files are kept in `im
 - Sloped attic ceiling in white-painted tongue-and-groove boards; greige wallpaper on the end walls
 - Painted yellow floorboards with a colorful striped kilim runner
 - Shows that exposed old wood also works in small, practical rooms like a closet, not just living spaces
+
+## 3. Close-up of the old log surface
+
+- Added: 2026-12-22
+- Source: FINN.no listing, same closet as picture 2 ([original image](https://images.finncdn.no/dynamic/1600w/2026/6/vertical-2/12/7/466/769/837_0802d742-433e-4e19-9151-be459f147f82.jpg))
+
+<img src="images/oldwood-03-log-wall-close-up.jpg" alt="Close-up of hand-hewn old logs" width="800">
+
+- Close-up of the texture: hand-hewn logs with rows of old axe marks, knots, cracks and nail holes
+- Cleaned to a pale, natural raw-wood color with no paint or dark varnish
+- A neat white skirting board and a glossy white panelled door frame the rough wood, so it looks cared for, not unfinished
