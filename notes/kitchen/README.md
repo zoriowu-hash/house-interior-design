@@ -7,6 +7,7 @@ Kitchen pictures I like, grouped by color. Each color has **one note** that hold
 | Color | Pictures | Note |
 |---|---|---|
 | Warm yellow | 1 | [warm-yellow.md](warm-yellow.md) |
+| Pink and red | 1 | [pink-red.md](pink-red.md) |
 
 ## Adding a picture
 
