@@ -40,3 +40,15 @@ All pictures are in this note, newest at the bottom. Image files are kept in `im
 - Close-up of the texture: hand-hewn logs with rows of old axe marks, knots, cracks and nail holes
 - Cleaned to a pale, natural raw-wood color with no paint or dark varnish
 - A neat white skirting board and a glossy white panelled door frame the rough wood, so it looks cared for, not unfinished
+
+## 4. Whole living room in honey-colored logs (Arendal, 1876)
+
+- Added: 2026-12-22
+- Source: FINN.no listing, Bendiksklev 9, Arendal: two-family house from 1876 in the old town centre ([listing](https://www.finn.no/realestate/homes/ad.html?finnkode=457445304), [original image](https://images.finncdn.no/dynamic/1600w/2026/12/vertical-2/14/4/457/445/304_7d5e3930-662b-4090-aa2e-dfd55050a176.jpg))
+
+<img src="images/oldwood-04-arendal-log-living-room.jpg" alt="Living room with exposed honey-colored log walls" width="800">
+
+- Every wall is bare, round old logs in a warm honey-brown, with the corner joints (laft) visible where the walls meet
+- White-painted board ceiling with a painted beam keeps the room light, so the wood doesn't feel heavy
+- Windows and door have grey-green painted frames; an old panelled door painted red stands out against the logs
+- Wide, worn dark floorboards; light green and grey-blue furniture and a crystal wall sconce
