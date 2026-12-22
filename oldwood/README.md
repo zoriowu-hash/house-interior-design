@@ -93,3 +93,16 @@ How to treat the walls: [log-wall-treatment.md](log-wall-treatment.md) (seal the
 - Door frame painted the same grey-beige, which ties the bench and door together
 - Through the door: a room with dusty-pink patterned wallpaper, leather sofas, a big monstera and an old gym vaulting box as a coffee table, so old logs on one side and colorful wallpaper on the other
 - Wide, pale, unvarnished pine floorboards; a vintage metal railway sign and antlers as decoration
+
+## 8. Bare log wall meets bird-pattern wallpaper in a hallway
+
+- Added: 2026-12-22
+- Source: Pinterest ([original image](https://i.pinimg.com/1200x/8f/5a/a6/8f5aa6a90476fbf68d18194a12d85b07.jpg)); original house / photographer not known
+
+<img src="images/oldwood-08-log-wall-and-bird-wallpaper-hall.jpg" alt="Bare log wall next to a wall with bird and flower wallpaper" width="400">
+
+- One wall of bare, warm golden old logs; the dark joint fibre (drev) between the logs is left visible as dark stripes, which adds to the old look
+- The wall next to it has a busy dark bird-and-flower wallpaper (looks like the William Morris "Strawberry Thief" pattern): bare wood and old-style wallpaper meeting in the corner
+- Doors and frames painted a soft sage grey-green; old white panelled door with a brass handle
+- Through the doorway: another room with darker brown log walls and a pale yellow tiled stove
+- Wide, pale pine floorboards, a jute rug, a vintage wall rack with an old storm lantern, and yellow flowers
