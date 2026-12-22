@@ -9,6 +9,7 @@ Kitchen pictures I like, grouped by color. Each color has **one note** that hold
 | Warm yellow | 1 | [warm-yellow.md](warm-yellow.md) |
 | Pink and red | 1 | [pink-red.md](pink-red.md) |
 | Grey and retro pink | 1 | [grey-retro-pink.md](grey-retro-pink.md) |
+| ❌ Wood and white (not for me) | 1 | [wood-white.md](wood-white.md) |
 
 ## Adding a picture
 
