@@ -4,6 +4,8 @@ Wooden houses where the old timber (log walls, beams, boards) is left exposed in
 
 All pictures are in this note, newest at the bottom. Image files are kept in `images/`.
 
+How to treat the walls: [log-wall-treatment.md](log-wall-treatment.md) (seal the joints with flax fibre, then brush with skimmed milk).
+
 ## 1. Exposed log wall next to a brick fireplace
 
 - Added: 2026-12-22

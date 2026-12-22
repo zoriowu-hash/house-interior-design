@@ -14,7 +14,7 @@ A running log of interior design ideas, inspiration, and references for the hous
 - `kitchen-plan/companies.md` — companies that could do the kitchen for me
 - `kitchen-plan/countertop-materials.md` — comparison of countertop materials
 - `notes/inspiration-links.md` — running list of links **in the order they were added**, each with the date and a short description
-- `oldwood/` — wooden houses with old timber exposed inside for a retro feeling (all pictures in `oldwood/README.md`)
+- `oldwood/` — wooden houses with old timber exposed inside for a retro feeling (all pictures in `oldwood/README.md`; how to treat the walls in `oldwood/log-wall-treatment.md`)
 - `color-combination/` — color combinations I like, one note per combination (images in `color-combination/images/`)
 - `notes/kitchen/` — kitchen pictures I like, grouped by color: one note per color (e.g. `notes/kitchen/warm-yellow.md`), image files in `notes/kitchen/images/`
 - More room- or topic-specific folders can be added as the project grows
