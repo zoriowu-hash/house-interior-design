@@ -80,3 +80,16 @@ How to treat the walls: [log-wall-treatment.md](log-wall-treatment.md) (seal the
 - White tongue-and-groove ceiling with a dark grey beam; wide, pale, unvarnished pine floorboards
 - Mixed with antiques (carved chair, crystal chandelier), light grey-painted dining chairs, a floral rug and big modern paintings
 - Good idea for my house: keep some rooms in bare wood and paint the logs white in others, so the house feels lighter but still old
+
+## 7. Log wall with a built-in painted bench, next to a wallpapered room
+
+- Added: 2026-12-22
+- Source: Pinterest ([original image](https://i.pinimg.com/1200x/f4/27/cb/f427cbc383ba2d60810dddd3761575fc.jpg)); original house / photographer not known
+
+<img src="images/oldwood-07-log-hall-built-in-bench.jpg" alt="Old log wall with built-in grey bench and view into wallpapered room" width="400">
+
+- Wide, hand-hewn old logs in warm honey-brown, left bare, with the cracks and darker patches near the floor still visible
+- A built-in corner bench in grey-beige painted panelling, with a matching chunky skirting board, runs along the bottom of the log wall: painted wood below, bare logs above
+- Door frame painted the same grey-beige, which ties the bench and door together
+- Through the door: a room with dusty-pink patterned wallpaper, leather sofas, a big monstera and an old gym vaulting box as a coffee table, so old logs on one side and colorful wallpaper on the other
+- Wide, pale, unvarnished pine floorboards; a vintage metal railway sign and antlers as decoration
