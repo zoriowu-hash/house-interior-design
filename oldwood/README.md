@@ -106,3 +106,15 @@ How to treat the walls: [log-wall-treatment.md](log-wall-treatment.md) (seal the
 - Doors and frames painted a soft sage grey-green; old white panelled door with a brass handle
 - Through the doorway: another room with darker brown log walls and a pale yellow tiled stove
 - Wide, pale pine floorboards, a jute rug, a vintage wall rack with an old storm lantern, and yellow flowers
+
+## 9. Grey weathered logs with black coat hooks
+
+- Added: 2026-12-23
+- Source: [original image](https://asset1-327a.kxcdn.com/w768384/DataImage.ashx/ee26220e-10661997/473/710) (saved here from the full-size 1000×1500 version on the same server); original house / photographer not known
+
+<img src="images/oldwood-09-grey-weathered-logs-coat-hooks.jpg" alt="Grey weathered round log wall with black iron coat hooks" width="400">
+
+- Round logs left bare and untreated-looking, weathered to a silvery grey with warm brown showing through; cracks and knots kept
+- Black iron double coat hooks on a black board, plus a second hook rail covered in a black-and-white woven textile
+- A big black-framed mirror leaning against the logs
+- Black spindle (Windsor-style) chairs, a camel knitted cardigan, a rattan lantern and a small Japanese maple: dark accents and warm natural textures against the grey wood
