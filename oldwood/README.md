@@ -130,3 +130,16 @@ How to treat the walls: [log-wall-treatment.md](log-wall-treatment.md) (seal the
 - Lower wall: vertical tongue-and-groove panelling painted muted sage green, topped by a matching peg rail
 - A sage-green bench with a ticking-stripe cushion, a straw hat, a canvas tote and a rust-red wool scarf
 - Idea for a hallway: old wood on the upper wall, painted panelling at the bottom where it gets knocked, and the peg rail as the line where the two meet
+
+## 11. Bathroom with weathered grey boards around the bath
+
+- Added: 2026-12-23
+- Source: Pinterest ([original image](https://i.pinimg.com/1200x/ab/e8/89/abe889ffb86b87e3f478acbced67d641.jpg)); original source not known. It looks like it may be AI-generated rather than a real house
+
+<img src="images/oldwood-11-weathered-board-bathroom.jpg" alt="Bathroom with weathered wood board walls and bath panel, built-in shelves and a snowy window" width="400">
+
+- Walls, ceiling beams, window frame and the bath panel all in old weathered boards, silvery grey-beige
+- Built-in open wooden shelves in an alcove next to the bath, holding white towels, baskets and greenery
+- Deep window with a wide wood sill looking out on snow
+- Warm details: candles, fairy lights, pine cones, a knitted throw, a woven jute bath mat and grey stone floor tiles
+- Idea: old wood can work in a bathroom too, if kept away from the direct splash zone (here the bath is a plain white tub, with wood only around it)
