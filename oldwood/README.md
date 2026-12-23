@@ -118,3 +118,15 @@ How to treat the walls: [log-wall-treatment.md](log-wall-treatment.md) (seal the
 - Black iron double coat hooks on a black board, plus a second hook rail covered in a black-and-white woven textile
 - A big black-framed mirror leaning against the logs
 - Black spindle (Windsor-style) chairs, a camel knitted cardigan, a rattan lantern and a small Japanese maple: dark accents and warm natural textures against the grey wood
+
+## 10. Dark old planks above sage-green panelling
+
+- Added: 2026-12-23
+- Source: picture pasted in chat (466×716); original source not known. It may be an AI-generated image rather than a real house
+
+<img src="images/oldwood-10-dark-planks-over-sage-panelling.png" alt="Dark weathered horizontal wood planks above sage green vertical panelling with a peg rail" width="400">
+
+- Upper wall: wide horizontal old boards, dark brown with lighter weathered patches, saw marks and nail holes kept
+- Lower wall: vertical tongue-and-groove panelling painted muted sage green, topped by a matching peg rail
+- A sage-green bench with a ticking-stripe cushion, a straw hat, a canvas tote and a rust-red wool scarf
+- Idea for a hallway: old wood on the upper wall, painted panelling at the bottom where it gets knocked, and the peg rail as the line where the two meet
