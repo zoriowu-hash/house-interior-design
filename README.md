@@ -21,4 +21,6 @@ A running log of interior design ideas, inspiration, and references for the hous
 
 ## Workflow
 
-Send Zorio a link (with or without a comment). Zorio appends it to the running list with the date and a short description, then commits and pushes — so it's always there to check later.
+Send a link or picture with a short comment (e.g. "kitchen, pink and red", "add this to old wood", "mark this as not for me"). The agent puts it in the right note, keeps the original picture unchanged, credits the source, then commits and pushes. So it's always there to check later.
+
+Full rules for agents (what goes where, formats, downloading pictures): [`.claude/skills/interior-notes/SKILL.md`](.claude/skills/interior-notes/SKILL.md).
