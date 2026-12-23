@@ -33,6 +33,24 @@ Measured from the photos. The sage is corrected for the photo's warm light, usin
 - Colored door frames and woodwork (pastel blue) link rooms with different wall colors.
 - Each room has its own color, but the same wood and the same soft tone keep the flat coherent.
 
+## Colored retro lamps
+
+**Why I love it:** the apartment uses lamps in several different colors, many of them retro. It's a really good way to add color.
+
+| Lamp | Color | Where (picture) |
+|---|---|---|
+| Wall-mounted clamp / shelf lamp | **Red** | Living room bookshelf (1, 2, 6) |
+| Floor lamp with a dome shade (the new IKEA PS lamp, per the article) | **Cobalt blue** | Next to the terracotta sofa (2, 3) |
+| Layered pendant in the PH style | White with red/orange accents | Over the living area by the loft ladder (3, 6) |
+| Arc floor lamp with a flat shade | White and chrome | Blue wall corner (16) |
+| Small mushroom table lamp | **Purple** | On the teak bedside cabinet, pink room (19, 20) |
+| Wall-mounted spotlight | Chrome | Pink room, above the bed (20) |
+| Enamel pendant | White | Kitchen (10) |
+| Paper lantern with a tassel | **Red** with teal | Loft (22) |
+
+- The lamps are small, so strong colors in them don't overwhelm the soft walls. They repeat the accent colors of the flat: red, cobalt blue and purple.
+- Mixing retro shapes (clamp lamp, PH-style pendant, mushroom lamp, arc lamp, paper lantern) makes the flat look collected over time rather than bought as a set.
+
 ## Living room and dining
 
 <img src="images/oslo-attic-01-living-overview-stove.webp" alt="Living room with beams, tiled stove and striped rug" width="800">
