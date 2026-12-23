@@ -11,12 +11,12 @@ Hex codes are sampled from the photos (sunlight and the camera shift them), so t
 | Room | Combination | Approx. colors |
 |---|---|---|
 | **Base everywhere** | Honey pine beams + pale pine floor + warm cream walls + white tiled stove + green plants | beams `#AF6E3D`–`#C79F73` |
-| **Living / dining** | Honey wood + **terracotta** sofa + **burgundy-and-blue** striped rug + small accents of **red** (wall lamp) and **cobalt blue** (floor lamp) + purple throw | terracotta `#8E432D`, rug burgundy `#59312B` |
+| **Living / dining** | Honey wood + **terracotta** sofa + **burgundy-and-blue** striped rug + small accents of **red** (wall lamp) and **cobalt blue** (floor lamp) + purple throw | terracotta `#8E432D`, rug burgundy `#59312B`, lilac throw `#A09FC7` |
 | **Kitchen** | **Butter yellow** cabinets and walls + **pastel blue** door frames + **cobalt blue** wall shelf + pale wood floor | cabinets `#CAB583`, wall `#D3CAAE`, cobalt `#04349D` |
 | **Terrace** | Cream boarded walls + **pale blue** table and chairs + bright flowers in boxes | — |
 | **Blue wall corner** | **Dusty blue** wall + bright **pine** chest of drawers + terracotta seat | wall `#9099AB`, pine `#DE903C` |
 | **Master bedroom** | **Warm yellow** walls + natural pine IKEA Ivar wardrobe | `#BB9748` |
-| **TV room / guest room** | **Dusty pink** walls and ceiling + **pink** sofa + **teak/burgundy** cabinet + **purple** lamp + multicolor cushion + pale yellow bedding | pink sofa `#C5999A`, lilac `#A09FC7` |
+| **TV room / guest room** | **Dusty pink** walls and ceiling + **pink** sofa + **teak/burgundy** cabinet + **purple** lamp + multicolor cushion + pale yellow bedding | pink sofa `#C5999A` |
 | **Loft** | White walls + **pale yellow** bedding + **mid blue** cabinets + red lantern | blue `#567081` |
 | **Bathroom** | **Light sage green** walls + grey terrazzo-look tiles + light wood vanity and shelves | sage `#ADAF79`, tiles `#948472` |
 | **Hall** | **Dusty blue** walls and wardrobe + **deep red** front door + pine floor | blue `#8996B0`, door `#57150B` |
