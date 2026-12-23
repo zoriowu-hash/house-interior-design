@@ -24,7 +24,8 @@ Their English is informal and sometimes misspelled ("kitcken", "coutertop", "woo
 | A kitchen picture, with a color ("warm yellow", "pink and red", "grey and retro pink") | `notes/kitchen/<color>.md`, image in `notes/kitchen/images/`. **One note per color, never one file per picture.** New color = new note + new row in `notes/kitchen/README.md`. |
 | A kitchen picture "not good" / "not for me" | Its own color note with **❌ Not for me** in the title and in the index row, with a **"Why it's not good:"** list using the owner's reasons (e.g. `wood-white.md`). Still worth keeping as an example of what to avoid. |
 | All pictures from one project page ("put the pictures in this project into a note") | One section for the project inside the color note, with the project's materials and paints if the page lists them (e.g. `warm-orange-wood-color.md`, Pluck Wandsworth kitchen, 15 pictures). |
-| A color combination ("pink, orange, green, red") | `color-combination/<colors-joined-by-dashes>.md`, images in `color-combination/images/`, row in `color-combination/README.md`. Include a **Palette** list and, if useful, hex codes. |
+| A color combination ("pink, orange, green, red") | `color-combination/<colors-joined-by-dashes>.md`, images in `color-combination/images/`, row in `color-combination/README.md`. Include a **Palette** list and a **color bar** (see below). |
+| "Download all the pictures in this page and extract the color combinations" | One note in `color-combination/` for the whole page: all pictures grouped by room, a table of the color combination per room with approximate hex codes, a color bar, and a few "lessons" (e.g. `oslo-attic-wood-and-colors.md`). |
 | Old exposed wood / log walls / "wood board exposed" picture | Append to `oldwood/README.md` as the next numbered picture (`## N. Title`), image `oldwood/images/oldwood-NN-short-description.ext`. All pictures stay in that one note, newest at the bottom. |
 | How to treat, repair or finish old wood | `oldwood/log-wall-treatment.md` (or a new how-to note in `oldwood/`, linked from `oldwood/README.md`). |
 | A firm kitchen decision ("add a point to the requirement") | `kitchen-plan/requirements.md`, next `## N.`, with `Decided:` date, the detail and **why**, and example pictures if given. Only decided things go here; ideas go in `notes/kitchen/`. |
@@ -70,6 +71,16 @@ After adding a note or a picture, **update the counts and rows in the matching i
 ## Reading a color code from a picture
 
 Sample an area's average color, e.g. `ffmpeg -i img -vf "crop=W:H:X:Y" -pix_fmt rgb24 -f rawvideo - | <average bytes>`. PIL is not installed; ffmpeg and sips are. Interior photos usually have a **strong warm color grade**, so raw pixels look browner than what the eye reads. Give the raw value, a value adjusted using white grout or white paint as the reference, and a "likely real-life" estimate. Say it's an estimate and suggest checking against real paint and tile samples. If the source page names the paint (e.g. Farrow & Ball), that beats any sampled value.
+
+## Color bar for color notes
+
+Every note in `color-combination/` gets a **color bar** under its palette or table: a row of swatches with name and hex code (the owner asked for this, like a design-tool palette strip). Make it with
+
+```
+python3 tools/color_bar.py color-combination/images/<note>-palette.svg "Name=#RRGGBB" "Name=#RRGGBB" ...
+```
+
+and embed it as `<img src="images/<note>-palette.svg" alt="Color bar ..." width="1000">` (use a smaller width for fewer colors, e.g. 800 for about 9 swatches). Put a short line under it that the codes are measured from photos and approximate. Use measured colors (see below), not invented ones. Order: woods/neutrals, then warm colors, then cool colors, darkest accents last. Render it to PNG (`sips -s format png in.svg --out preview.png`) and look at it before committing. When a new picture adds a new color to a note, update its bar.
 
 ## Searching FINN.no for old houses with exposed log walls
 

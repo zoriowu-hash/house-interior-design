@@ -3,6 +3,12 @@
 - Added: 2026-12-22
 - Note: Warm pink, orange and rust-red together with a muted green or blue-grey. The cool, dusty green or blue stops the warm colors from becoming too sweet.
 
+### Color bar
+
+<img src="images/pink-orange-green-red-palette.svg" alt="Color bar of the pink, orange, green and red palette with hex codes" width="800">
+
+Measured from the photos (approximate). Photos with warm light make colors look browner than in real life, so check against real paint samples. The sage tile is corrected for the warm light using the white grout; grey-blue and rust red come from a website screenshot, so they are exact.
+
 ## 1. Green tiles in an orange-toned kitchen
 
 - Source: The Design Files — [Interiors Before & After: Best of 2026](https://thedesignfiles.net/2026/12/interiors-before-and-after-best-of-2026) (Queens St project)

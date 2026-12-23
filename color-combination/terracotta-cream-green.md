@@ -12,6 +12,12 @@
 - **Natural tan** — sisal stair runner, rattan furniture, jute rug, oak floor
 - **Brass** — door knob, light fittings, taps
 
+### Color bar
+
+<img src="images/terracotta-cream-green-palette.svg" alt="Color bar of the terracotta, cream and dark green palette with hex codes" width="1000">
+
+Measured from the photos (approximate). Photos with warm light make colors look browner than in real life, so check against real paint samples.
+
 ## 1. Front of the house
 
 <img src="images/terracotta-cream-01-facade.jpeg" alt="Facade with coral door" width="400">
