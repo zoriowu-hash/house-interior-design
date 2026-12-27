@@ -11,7 +11,7 @@ Comparison of kitchen countertop materials.
 | **Newer mineral composites** | Low-silica or silica-free alternatives to traditional quartz; easy maintenance | Composition and performance differ considerably between products | Medium–high |  |
 | **Porcelain / ceramic slabs** | Excellent heat, stain, and scratch resistance; many stone-look finishes | Edges can chip; skilled fabrication needed; patterns may not run through the slab | Medium–high |  |
 | **Sintered stone / ultra-compact surfaces** | Highly resistant to heat, stains, and scratches; examples include Dekton | Impact can chip edges; fabrication and repairs can be costly | High |  |
-| **Granite** | Natural variation; durable; good heat and scratch resistance | Some slabs need sealing; colours and patterns vary | Medium–high |  |
+| **Granite** | Natural variation; durable; good heat and scratch resistance | Some slabs need sealing; colours and patterns vary | Medium–high | ✅ Yes — chosen look: black granite with white streaks (Cosmic Black), stands heat. See [requirement 2](requirements.md#2-worktop-black-granite-with-white-streaks) |
 | **Quartzite — natural stone** | Natural veining; hard and durable; good heat resistance | Often expensive; may need sealing; verify the stone’s actual identity | High–very high |  |
 | **Marble** | Distinctive natural veining; classic appearance | Lemon, vinegar, and other acids etch it; scratches and stains more easily | High–very high |  |
 | **Soapstone** | Nonporous; good heat resistance; develops a natural patina | Scratches and dents relatively easily; limited colour range | High |  |
