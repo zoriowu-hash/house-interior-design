@@ -52,3 +52,47 @@ Warm, orange-toned wood (elm, Douglas fir, London plane) combined with strong co
 - Different woods are mixed on purpose, which makes it look collected rather than a matching set.
 - The worktop is a veined marble, not plain white, so it doesn't cut across the wood (compare [wood-white.md](wood-white.md)).
 - The red patterned floor, pinkish limewash walls and green window frames tie it all together.
+
+## 2. The Antique Dealer's Kitchen (Pluck)
+
+- Added: 2026-12-27
+- Source: Pluck — [The Antique Dealer's Kitchen](https://www.pluck.co.uk/kitchen-project/the-antique-dealers-kitchen/) (Edwardian house of Kate Benton, make-up designer for film and TV, and Jim, founder of Goldhawk Vintage). Photographer: Rachael Smith
+
+**The idea:** the owners collect antiques, flea-market and auction finds, so they asked for a kitchen that "didn't feel too fitted or kitchen-y". The cabinetry stays simple and quiet, leaving room for old furniture to be the star.
+
+**Materials (from the project page):**
+- Cupboards: two different finishes on the two walls of the L: **Elm** wood and **Brockwell Moss** (soft green). The change of finish makes it feel less like one fitted kitchen; the green adds earthy warmth to the darkest corner
+- Worktop and splashback: **Corian** with hazelnut swirls running through it
+- Walls: **chalk wash** from Craig & Rose, with a raw plaster look
+- Island: a **vintage typesetting table**
+- Layout: L-shaped
+
+### The kitchen
+
+<img src="images/wood-color-16-antique-overview-typesetting-island.jpg" alt="Elm kitchen with vintage typesetting table as island and enamel sign" width="800">
+
+<img src="images/wood-color-17-antique-moss-green-tall-units.jpg" alt="Moss green tall units beside the elm run" width="400"> <img src="images/wood-color-18-antique-corner-botanical-prints.jpg" alt="Corner with botanical prints, old flour tin and elm cupboards" width="400">
+
+<img src="images/wood-color-19-antique-elm-run-shelves.jpg" alt="Elm run with open shelves, scales and wall lamps" width="400"> <img src="images/wood-color-20-antique-elm-drawers-bread-bin.jpg" alt="Elm drawers with cream bread bin and toaster" width="400">
+
+<img src="images/wood-color-21-antique-ginger-beer-sign-cat.jpg" alt="Old ginger beer enamel sign over the sink window" width="400"> <img src="images/wood-color-22-antique-bay-window-seat.jpg" alt="Bay window seat with striped cushions" width="400">
+
+### Dining end
+
+<img src="images/wood-color-24-antique-dining-brick-wall.jpg" alt="Dining table under a skylight with brick wall and yellow sign" width="800">
+
+<img src="images/wood-color-23-antique-dresser-yellow-sign.jpg" alt="Antique dresser with bottles and doll heads under a yellow enamel sign" width="400">
+
+<img src="images/wood-color-25-antique-dining-to-kitchen.jpg" alt="Dining table looking back to the kitchen" width="800">
+
+- Very dark old floorboards; antique pine island and old dresser full of bottles and curios
+- Old enamel advertising signs ("Batey's Ginger Beer", a yellow "St Bruno" sign) as wall art
+- Raw brick wall in the dining part, a skylight, trailing plants hanging down
+- Brass swing-arm wall lamps and a beaded pendant; bay window seat with striped cushions and yellow pillows
+- Small red accents: red stool seats, red chair cushions
+
+**What stands out:**
+- Antiques and modern kitchen mixed: simple, handle-less elm and green cupboards with a real old table as the island.
+- Two cupboard finishes (elm + moss green) instead of one, so it doesn't look like a single fitted unit.
+- Warm earthy palette: orange elm, moss green, plaster pink-beige walls, dark wood floor, with yellow and red as small accents.
+- The worktop has a warm swirl, not plain white, again avoiding the problem in [wood-white.md](wood-white.md).
