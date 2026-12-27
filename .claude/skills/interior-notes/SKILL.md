@@ -22,6 +22,7 @@ Their English is informal and sometimes misspelled ("kitcken", "coutertop", "woo
 | The owner asks for… | Put it in |
 |---|---|
 | A kitchen picture, with a color ("warm yellow", "pink and red", "grey and retro pink") | `notes/kitchen/<color>.md`, image in `notes/kitchen/images/`. **One note per color, never one file per picture.** New color = new note + new row in `notes/kitchen/README.md`. |
+| "Put this note also in color combination" | A short note in `color-combination/` with palette, color bar and 1–3 pictures linked from `../notes/kitchen/images/` (don't copy the image files), linking both ways (e.g. `color-combination/terracotta-oak-black.md`). |
 | A kitchen picture "not good" / "not for me" | Its own color note with **❌ Not for me** in the title and in the index row, with a **"Why it's not good:"** list using the owner's reasons (e.g. `wood-white.md`). Still worth keeping as an example of what to avoid. |
 | All pictures from one project page ("put the pictures in this project into a note") | One section for the project inside the color note, with the project's materials and paints if the page lists them (e.g. `warm-orange-wood-color.md`, Pluck Wandsworth kitchen, 15 pictures). |
 | A color combination ("pink, orange, green, red") | `color-combination/<colors-joined-by-dashes>.md`, images in `color-combination/images/`, row in `color-combination/README.md`. Include a **Palette** list and a **color bar** (see below). |
@@ -70,7 +71,7 @@ After adding a note or a picture, **update the counts and rows in the matching i
 
 ## Reading a color code from a picture
 
-Sample an area's average color, e.g. `ffmpeg -i img -vf "crop=W:H:X:Y" -pix_fmt rgb24 -f rawvideo - | <average bytes>`. PIL is not installed; ffmpeg and sips are. Interior photos usually have a **strong warm color grade**, so raw pixels look browner than what the eye reads. Give the raw value, a value adjusted using white grout or white paint as the reference, and a "likely real-life" estimate. Say it's an estimate and suggest checking against real paint and tile samples. If the source page names the paint (e.g. Farrow & Ball), that beats any sampled value.
+Use `python3 tools/sample_colors.py PICTURE PREVIEW_W name:x:y:size ...` (prints raw and white-balanced hex; positions are in a PREVIEW_W×400 preview, so make a gridded preview first, see the script's help). Or sample an area's average color by hand, e.g. `ffmpeg -i img -vf "crop=W:H:X:Y" -pix_fmt rgb24 -f rawvideo - | <average bytes>`. PIL is not installed; ffmpeg and sips are. Interior photos usually have a **strong warm color grade**, so raw pixels look browner than what the eye reads. Give the raw value, a value adjusted using white grout or white paint as the reference, and a "likely real-life" estimate. Say it's an estimate and suggest checking against real paint and tile samples. If the source page names the paint (e.g. Farrow & Ball), that beats any sampled value.
 
 ## Color bar for color notes
 

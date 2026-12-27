@@ -2,6 +2,8 @@
 
 Matt terracotta cupboards with golden oak, topped with a black stone worktop with white streaks. Three strong materials in about equal amounts.
 
+Also in color combinations: [Terracotta + oak + black](../../color-combination/terracotta-oak-black.md) (palette and color bar).
+
 ## 1. A Kitchen in Kentish Town with Oak and Terracotta (Pluck)
 
 - Added: 2026-12-27
