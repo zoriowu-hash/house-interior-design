@@ -30,3 +30,14 @@ Requirements I have **decided** on for my kitchen. Inspiration and ideas still b
 <img src="../notes/kitchen/images/terracotta-oak-black-01-overview-island.jpg" alt="Black granite worktop on oak island with terracotta cupboards" width="800">
 
 <img src="../notes/kitchen/images/terracotta-oak-black-10-cosmic-black-granite-detail.jpg" alt="Cosmic Black granite close-up" width="400">
+
+## 3. Wall cabinet to buy: "Store veggskap 60x60 cm", bordeaux (Rum21)
+
+- Decided: 2026-12-29
+- Detail: I need to buy this wall cabinet for the kitchen.
+- Product: Store veggskap (large wall cabinet), 60 × 60 cm, color **bordeaux** (deep wine red), product no. 434809
+- Shop: Rum21 — https://www.rum21.com/no/p/store-veggskap-60x60-cm-bordeaux_434809/
+- Price / depth / material: not recorded yet (the shop's page blocks automatic reading; check on the page)
+- Fits with: the deep red accents I like (rust red in [pink + orange + green + red](../color-combination/pink-orange-green-red.md), the deep red door in the [Oslo attic](../color-combination/oslo-attic-wood-and-colors.md))
+- Status: not bought yet
+
