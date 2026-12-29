@@ -41,3 +41,18 @@ Companies that could do the kitchen for me, with contact details and notes.
 
 <img src="images/jke-nordic-studio-02-handle-detail.jpg" alt="Nordic Studio solid wood handle and rounded corner detail" width="400">
 
+## 2. Drømmekjøkkenet
+
+- Added: 2026-12-29
+- Website: https://www.drommekjokkenet.no/ (inspiration page: https://www.drommekjokkenet.no/kjokken/kjokkeninspirasjon)
+- What they do: Norwegian kitchen chain with stores around the country (part of the Swedish Ballingslöv group). Kitchens, bathrooms and wardrobes: kitchen models, wood kitchens (trekjøkken), fronts, worktops (benkeplater), kitchen islands, white goods, handles and taps, plus installation of kitchens and worktops.
+- Meetings: **free kitchen meeting** with a kitchen expert, booked on the website (search by place or postcode to find the nearest store)
+- Useful tools on the site:
+  - **Kitchen Lab**: plan the kitchen yourself online
+  - **Order samples** (bestill vareprøver) of fronts and worktops
+  - NCS color chart for kitchen fronts, so fronts can be painted in a chosen color
+  - Inspiration: home visits (Hjemme hos), trends and moodboards
+- Nearest store: not found yet (the store list on their site only loads in a browser). Search "Drammen" in their meeting booking.
+- Price level / quote: not known yet
+- Notes / status: not contacted yet. Ask whether they can do a black granite worktop with white streaks ([requirement 2](requirements.md#2-worktop-black-granite-with-white-streaks)) and colored fronts like terracotta.
+
