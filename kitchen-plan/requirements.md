@@ -39,7 +39,7 @@ Requirements I have **decided** on for my kitchen. Inspiration and ideas still b
 
 <img src="images/steel-worktop-oak-u-kitchen.png" alt="Oak kitchen with thin stainless steel worktop" width="400">
 
-- Example picture 2 (pasted by me, source not recorded): one long run of oak drawers with thin steel bar handles under a thin stainless steel worktop with a welded-in sink, below a big white window; white walls, black ceiling spots, pale pine floor.
+- Example picture 2 (source: [Instagram post](https://www.instagram.com/p/DRkdIIPDlXF/)): one long run of oak drawers with thin steel bar handles under a thin stainless steel worktop with a welded-in sink, below a big white window; white walls, black ceiling spots, pale pine floor.
 
 <img src="images/steel-worktop-oak-window-run.png" alt="Oak drawers with thin stainless steel worktop under a window" width="400">
 
