@@ -2,7 +2,7 @@
 
 - Added: 2026-12-28
 - Source: Pluck — [A Kitchen in Kentish Town with Oak and Terracotta](https://www.pluck.co.uk/kitchen-project/a-kitchen-in-kentish-town-with-oak-and-terracotta/). All pictures and details are in the kitchen note [Terracotta, oak and black](../notes/kitchen/terracotta-oak-black.md).
-- Note: Three main tones in about equal amounts: matt **terracotta**, golden **oak** and **black** stone with **white streaks**, set in a calm white room with pale stone floor. I like this combination so much I chose the same worktop ([requirement 2](../kitchen-plan/requirements.md#2-worktop-black-granite-with-white-streaks)).
+- Note: Three main tones in about equal amounts: matt **terracotta**, golden **oak** and **black** stone with **white streaks**, set in a calm white room with pale stone floor. I liked this combination so much I first chose the same worktop (later changed to stainless steel, see [requirement 2](../kitchen-plan/requirements.md#2-worktop-stainless-steel)).
 
 ## Palette
 

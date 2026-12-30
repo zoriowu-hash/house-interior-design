@@ -20,16 +20,15 @@ Requirements I have **decided** on for my kitchen. Inspiration and ideas still b
 
 <img src="images/shelf-hood-courtney-ilfield.jpg" alt="Example 2: hood built into the shelf" width="400">
 
-## 2. Worktop: black granite with white streaks
+## 2. Worktop: stainless steel
 
-- Decided: 2026-12-27
-- Detail: The worktop should be like the one in the Pluck Kentish Town kitchen: **Cosmic Black granite**, a dark rock-grey / black stone with white and crystal streaks running through it. It goes with the main tones I like (terracotta, wood and black), and granite stands heat well (see [countertop-materials.md](countertop-materials.md)).
-- Ask kitchen companies for: Cosmic Black granite or a similar black granite with white veining. Check the actual slab before buying, since the pattern varies from slab to slab, and ask whether it needs sealing.
-- Example: [Terracotta, oak and black kitchen](../notes/kitchen/terracotta-oak-black.md) (source: [Pluck](https://www.pluck.co.uk/kitchen-project/a-kitchen-in-kentish-town-with-oak-and-terracotta/))
-
-<img src="../notes/kitchen/images/terracotta-oak-black-01-overview-island.jpg" alt="Black granite worktop on oak island with terracotta cupboards" width="800">
-
-<img src="../notes/kitchen/images/terracotta-oak-black-10-cosmic-black-granite-detail.jpg" alt="Cosmic Black granite close-up" width="400">
+- Decided: 2026-12-30 (changed from black granite with white streaks, decided 2026-12-27)
+- Detail: The worktop should be **stainless steel**. It stands heat, is hygienic, and can be made in one piece with the sink (see [countertop-materials.md](countertop-materials.md)). Downside: it shows scratches and fingerprints and can dent, so ask for a brushed finish.
+- Ask kitchen companies for: a stainless steel worktop, ideally with the sink welded in, and the thickness of the steel.
+- Norwegian kitchen designs to look at with a stainless steel worktop:
+  1. Kvik **Veda** (mossy green front, `#757F75`) — https://www.kvik.no/kjoekken/designs/veda?c=757f75 — fronts of recycled wood fibre; colors mossy green, dark oak, light oak; round handles in brushed steel, black, apricot or sage green, or handleless (Veda Touch).
+  2. HTH **Parallel** — https://www.hth.no/koekken/koekkendesign/parallel/ — slatted (spile) kitchen in solid oak.
+- Earlier choice (no longer the plan): Cosmic Black granite, like the [Terracotta, oak and black kitchen](../notes/kitchen/terracotta-oak-black.md).
 
 ## 3. Wall cabinet to buy: "Store veggskap 60x60 cm", bordeaux (Rum21)
 

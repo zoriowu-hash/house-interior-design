@@ -9,7 +9,7 @@ Also in color combinations: [Terracotta + oak + black](../../color-combination/t
 - Added: 2026-12-27
 - Source: Pluck — [A Kitchen in Kentish Town with Oak and Terracotta](https://www.pluck.co.uk/kitchen-project/a-kitchen-in-kentish-town-with-oak-and-terracotta/) (extension by architects Green and Teggin). Photographer: Pluck
 
-**Why I love it:** the combination of terracotta, wood and black as the main tones, with the white pattern in the black worktop. I want the same worktop: see [requirement 2](../../kitchen-plan/requirements.md#2-worktop-black-granite-with-white-streaks).
+**Why I love it:** the combination of terracotta, wood and black as the main tones, with the white pattern in the black worktop. I first wanted the same worktop, later changed to stainless steel: see [requirement 2](../../kitchen-plan/requirements.md#2-worktop-stainless-steel).
 
 **Materials (from the project page):**
 - Island and some cupboards: **oak**, golden tones with a swirling grain

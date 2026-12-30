@@ -54,5 +54,5 @@ Companies that could do the kitchen for me, with contact details and notes.
   - Inspiration: home visits (Hjemme hos), trends and moodboards
 - Nearest store: not found yet (the store list on their site only loads in a browser). Search "Drammen" in their meeting booking.
 - Price level / quote: not known yet
-- Notes / status: not contacted yet. Ask whether they can do a black granite worktop with white streaks ([requirement 2](requirements.md#2-worktop-black-granite-with-white-streaks)) and colored fronts like terracotta.
+- Notes / status: not contacted yet. Ask whether they can do a stainless steel worktop ([requirement 2](requirements.md#2-worktop-stainless-steel)) and colored fronts like terracotta.
 
