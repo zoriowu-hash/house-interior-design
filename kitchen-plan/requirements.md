@@ -43,7 +43,7 @@ Requirements I have **decided** on for my kitchen. Inspiration and ideas still b
 
 <img src="images/steel-worktop-oak-window-run.png" alt="Oak drawers with thin stainless steel worktop under a window" width="400">
 
-- Example picture 3 (pasted by me, source not recorded): oak U-kitchen with a thin stainless steel worktop and welded-in sink, tall oak cabinets with built-in oven, painted white brick wall under a sloped wood-wool ceiling, black track spots, black plinth, oak parquet floor.
+- Example picture 3 (source: [Instagram post](https://www.instagram.com/p/DDeezZgN9hs/)): oak U-kitchen with a thin stainless steel worktop and welded-in sink, tall oak cabinets with built-in oven, painted white brick wall under a sloped wood-wool ceiling, black track spots, black plinth, oak parquet floor.
 
 <img src="images/steel-worktop-oak-white-brick.png" alt="Oak U-kitchen with stainless steel worktop and white brick wall" width="400">
 
