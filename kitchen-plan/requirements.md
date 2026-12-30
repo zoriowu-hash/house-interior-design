@@ -24,6 +24,10 @@ Requirements I have **decided** on for my kitchen. Inspiration and ideas still b
 
 - Decided: 2026-12-30 (changed from black granite with white streaks, decided 2026-12-27)
 - Detail: The worktop should be **stainless steel**. It stands heat, is hygienic, and can be made in one piece with the sink (see [countertop-materials.md](countertop-materials.md)). Downside: it shows scratches and fingerprints and can dent, so ask for a brushed finish.
+- **Buy it here:** Benkeplatefabrikken — "Massiv stålbenkeplate" (solid steel worktop, item 29426), steel **more than 5 mm thick** — [my configured worktop](https://www.benkeplatefabrikken.no/shop/cms-541.html?form=3&l=130-200-140&d=61-61-61&s=1-3&mat=911&vare=29426&fra=massiv-staalbenkeplate-29426p)
+  - Saved in the link: shape 3 with three sections, lengths 130 / 200 / 140 cm, depth 61 cm each (probably a U-shape; check on the page)
+  - Price: not recorded (the configurator only loads in a browser)
+  - Status: not bought yet
 - Ask kitchen companies for: a stainless steel worktop, ideally with the sink welded in, and the thickness of the steel.
 - Norwegian kitchen designs to look at with a stainless steel worktop:
   1. Kvik **Veda** (mossy green front, `#757F75`) — https://www.kvik.no/kjoekken/designs/veda?c=757f75 — fronts of recycled wood fibre; colors mossy green, dark oak, light oak; round handles in brushed steel, black, apricot or sage green, or handleless (Veda Touch).
