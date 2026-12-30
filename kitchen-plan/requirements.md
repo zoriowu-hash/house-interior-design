@@ -47,6 +47,8 @@ Requirements I have **decided** on for my kitchen. Inspiration and ideas still b
 
 <img src="images/steel-worktop-oak-white-brick.png" alt="Oak U-kitchen with stainless steel worktop and white brick wall" width="400">
 
+- More examples (link only, no picture saved yet): [Instagram post](https://www.instagram.com/p/DY9cU0mjAIb/)
+
 - Earlier choice (no longer the plan): Cosmic Black granite, like the [Terracotta, oak and black kitchen](../notes/kitchen/terracotta-oak-black.md).
 
 ## 3. Wall cabinet to buy: "Store veggskap 60x60 cm", bordeaux (Rum21)
