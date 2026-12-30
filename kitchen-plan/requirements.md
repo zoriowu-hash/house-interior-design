@@ -35,7 +35,7 @@ Requirements I have **decided** on for my kitchen. Inspiration and ideas still b
   2. HTH **Parallel** — https://www.hth.no/koekken/koekkendesign/parallel/ — slatted (spile) kitchen in solid oak.
   3. Hamran **private home in Billingstad** (with architects Smau) — https://hamran.no/kjokkeninspirasjon/privat-bolig-billingstad/ — polished stainless steel worktop and steel-clad island, oak fronts with vertical grain, bright orange cabinet insides, pine ceiling, oak drawers with dovetail corners.
   4. Nordiska Kök **dark oak kitchen with stainless steel** (Copenhagen; Swedish workshop) — https://www.nordiskakok.com/wooden-kitchen-stainless-steel — dark brown stained oak fronts with hidden handles, stainless steel worktop, rustic oak island, travertine door arch, round glass ceiling lamp by Helle Mardahl.
-- Example picture (pasted by me, source not recorded): oak U-kitchen with a thin brushed stainless steel worktop wrapping over the peninsula, undermount steel sink, open shelves with warm light, sage-grey wall and plants in the window. The thin steel edge on warm oak is the look I want.
+- Example picture (pasted by me, source not recorded): oak U-kitchen with a thin brushed stainless steel worktop wrapping over the peninsula, undermount steel sink, open shelves with warm light, sage-grey wall and plants in the window.
 
 <img src="images/steel-worktop-oak-u-kitchen.png" alt="Oak kitchen with thin stainless steel worktop" width="400">
 
